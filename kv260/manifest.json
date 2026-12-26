@@ -1,0 +1,23 @@
+{
+  "core_id": "sms",
+  "krister_repo": "https://github.com/KriSTer-devel/SMS_KriSTer",
+  "name": "Sega Master System / Game Gear",
+  "category": "Console",
+  "upstream_repo": "https://github.com/MiSTer-devel/SMS_MiSTer.git",
+  "upstream_commit": "bb77fbd8deca57e384d276e0ddb0454ee0242d32",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_sms_kv260.tcl",
+  "rtl_file_count": 17,
+  "pll": {
+    "vco_mhz": 1000.0,
+    "err_pct": 0.0035,
+    "mult_f": 20.0,
+    "divclk_divide": 1,
+    "clk0_divide_f": 18.625,
+    "clk1_divide": 19,
+    "clk2_divide": 19
+  },
+  "verification_status": "VERIFIED LIVE HDMI PASS",
+  "hdmi_status": "256x192 @ 59.92 Hz, AXI_ERR=0"
+}
